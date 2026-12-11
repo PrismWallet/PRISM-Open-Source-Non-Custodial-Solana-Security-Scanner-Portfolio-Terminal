@@ -1,0 +1,31 @@
+{
+  "name": "prism-desktop",
+  "version": "1.0.0",
+  "description": "Prism — Non-Custodial Solana Security Scanner & Terminal",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+     "build": {
+    "appId": "com.prism.wallet",
+    "productName": "Prism",
+    "win": {
+      "target": "msi",
+      "icon": "icon.ico",
+      "artifactName": "prism.msi"
+    },
+    "msi": {
+      "oneClick": false,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Prism"
+    }
+  },
+
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  }
+}

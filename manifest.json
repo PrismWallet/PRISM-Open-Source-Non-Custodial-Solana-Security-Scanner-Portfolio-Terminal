@@ -1,0 +1,17 @@
+{
+  "name": "PRISM — Solana Security Terminal",
+  "short_name": "PRISM",
+  "description": "100% Non-Custodial Solana Security Scanner, MEV-Safe Swap & Rent Reclaimer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0D1F1A",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
